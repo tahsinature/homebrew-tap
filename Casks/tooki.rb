@@ -1,8 +1,8 @@
 # Homebrew cask, published in the tahsinature/homebrew-tap repository.
 # The release workflow fills in `version` and `sha256` and pushes this file to the tap.
 cask "tooki" do
-  version "0.19.0"
-  sha256 "173e74f97cfb2ac6dbb20b26431e1139e5de1cef6387321c6b409dbe69e008f7"
+  version "0.20.0"
+  sha256 "2e9f86422d30c4ecca07d9a3413e8d3575337ae8ab52f8aaa2d96fe146d05a36"
 
   url "https://github.com/tahsinature/tooki/releases/download/v#{version}/Tooki.dmg"
   name "Tooki"
