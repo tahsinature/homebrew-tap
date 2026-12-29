@@ -1,8 +1,8 @@
 # Homebrew cask, published in the tahsinature/homebrew-tap repository.
 # The release workflow fills in `version` and `sha256` and pushes this file to the tap.
 cask "typa" do
-  version "0.1.26"
-  sha256 "25db19d73376f670b94127c02aac1a6e35af8df4dc53a7b2e05aa502a1fa23c1"
+  version "0.1.27"
+  sha256 "7f071bc4c0a275cc09d3586769be2fbb8379f4e60b48ed2cd07e14f04f13c3b2"
 
   url "https://github.com/tahsinature/typa/releases/download/v#{version}/Typa_#{version}_universal.dmg"
   name "Typa"
